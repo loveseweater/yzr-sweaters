@@ -16,7 +16,7 @@
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{
   font-family:var(--sans);
   color:var(--ink);
@@ -85,6 +85,13 @@ article a:hover{color:var(--rust)}
 article em{color:var(--ink)}
 article strong{color:var(--ink)}
 
+/* Data tables in articles: styled on PC, horizontally scrollable on phones */
+article table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15.5px}
+article th,article td{padding:10px 14px;border:1px solid var(--line);text-align:left;vertical-align:top}
+article th{background:var(--cream-2);color:var(--ink);font-weight:600}
+article tr:nth-child(even) td{background:rgba(230,221,208,.28)}
+article td,article th{overflow-wrap:break-word}
+
 /* CTA box */
 .cta{
   margin:34px 0 8px;padding:26px 28px;background:var(--white);
@@ -100,6 +107,16 @@ article strong{color:var(--ink)}
   article h2{font-size:23px}
   article h3{font-size:18px}
   article p,article li{font-size:16px}
+}
+/* Wide data tables scroll sideways instead of overflowing the screen */
+@media(max-width:700px){
+  article table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  article th,article td{min-width:8.5em;padding:9px 12px;font-size:14.5px}
+}
+@media(max-width:520px){
+  article{padding:44px 16px 56px}
+  .cta{padding:20px 18px}
+  .cta .btn{width:100%;text-align:center;margin-right:0}
 }
 
 /* ===== Footer ===== */
