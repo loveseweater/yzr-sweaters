@@ -4,7 +4,7 @@
 /* Page hero banner */
 .page-hero{background:var(--cream-2);border-bottom:1px solid var(--line);padding:60px 0}
 .page-hero .eyebrow{font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--wool-dark);margin-bottom:14px;font-weight:600}
-.page-hero h1{font-family:var(--serif);font-size:38px;line-height:1.2;font-weight:700;margin-bottom:14px}
+.page-hero h1{font-family:var(--serif);font-size:38px;line-height:1.2;font-weight:700;letter-spacing:-.01em;margin-bottom:14px}
 .page-hero p{color:var(--ink-soft);font-size:17px;max-width:660px}
 
 /* Content blocks */
