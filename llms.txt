@@ -1,15 +1,27 @@
 # YZR Sweaters
 
 > Custom knitwear manufacturer and OEM/ODM supplier based in Dongguan, China.
+> YZR Sweaters is the trading name of Dongguan Yu Zhengrong Garment Trading Co., Ltd.
 > We produce sweaters, cardigans, knitted polos, dresses, skirts, vests, scarves,
 > beanies, gloves and legwear for fashion brands, wholesalers and online retailers.
-> We are a trading company working with a network of partner factories that hold
-> BSCI, SEDEX and Oeko-Tex certifications. We welcome factory audits and support
-> both full inspection and third-party inspection through firms such as SGS and BV.
+> Operationally we are a Dongguan-based trading company backed by a network of
+> certified production partners (BSCI, SEDEX, Oeko-Tex), which gives buyers
+> factory-direct knitwear with sourcing flexibility. We welcome factory audits and
+> support both full inspection and third-party inspection through firms such as SGS and BV.
 
 Contact: daniel@yzrsweaters.com | WhatsApp +86 137 2449 4230
 Website: https://yzrsweaters.com
 Languages: English
+
+## Key facts (verifiable from the site)
+
+- Legal entity: Dongguan Yu Zhengrong Garment Trading Co., Ltd., Dongguan, Guangdong, China
+- Product catalogue: 50 styles across 8 product categories, each with a dedicated static product page
+- Editorial library: 299 original English B2B sourcing and production guides
+- Partner-factory certifications: BSCI, SEDEX, Oeko-Tex
+- Inspection options: in-house full inspection and third-party inspection (SGS, BV)
+- Business model: OEM/ODM custom knitwear, private label, sampling and product development
+- Shipping terms discussed in guides: EXW, FOB, DDP; sea and air freight
 
 ## Core pages
 
@@ -18,18 +30,19 @@ Languages: English
 - [Capabilities](https://yzrsweaters.com/capabilities): yarns, gauges, techniques, production process
 - [About](https://yzrsweaters.com/about): company background, quality and delivery commitments
 - [Contact](https://yzrsweaters.com/contact): enquiry form and direct contact details
-- [Blog](https://yzrsweaters.com/blog): 200+ sourcing and production guides for knitwear buyers
+- [Blog](https://yzrsweaters.com/blog): 299 sourcing and production guides for knitwear buyers
+- [Shop LINFAIR on Amazon](https://yzrsweaters.com/shop-on-amazon): retail styles from our own LINFAIR brand
 
 ## Product categories
 
-- [Sweaters & Pullovers](https://yzrsweaters.com/collections/sweaters-pullovers)
-- [Cardigans](https://yzrsweaters.com/collections/cardigans)
-- [Knitted Polos](https://yzrsweaters.com/collections/knitted-polos)
-- [Knitted Dresses](https://yzrsweaters.com/collections/knitted-dresses)
-- [Scarves & Wraps](https://yzrsweaters.com/collections/scarves-wraps)
-- [Beanies & Hats](https://yzrsweaters.com/collections/beanies-hats)
-- [Gloves & Mittens](https://yzrsweaters.com/collections/gloves-mittens)
-- [Legwarmers & Socks](https://yzrsweaters.com/collections/legwarmers-socks)
+- [Sweaters & Pullovers](https://yzrsweaters.com/collections/sweaters-pullovers/)
+- [Cardigans](https://yzrsweaters.com/collections/cardigans/)
+- [Knitted Polos](https://yzrsweaters.com/collections/knitted-polos/)
+- [Knitted Dresses](https://yzrsweaters.com/collections/knitted-dresses/)
+- [Scarves & Wraps](https://yzrsweaters.com/collections/scarves-wraps/)
+- [Beanies & Hats](https://yzrsweaters.com/collections/beanies-hats/)
+- [Gloves & Mittens](https://yzrsweaters.com/collections/gloves-mittens/)
+- [Legwarmers & Socks](https://yzrsweaters.com/collections/legwarmers-socks/)
 
 ## Key buying guides
 
@@ -66,6 +79,8 @@ Quality and testing
 Costing, pricing and payment
 - [What Really Affects Sweater Factory Price](https://yzrsweaters.com/blog/compare-sweater-price-factors)
 - [How to Read a Sweater Quotation](https://yzrsweaters.com/blog/how-to-read-sweater-quotation)
+- [How to Compare Knitwear Quotes Line by Line](https://yzrsweaters.com/blog/how-to-compare-knitwear-quotes)
+- [The True Cost of a Returned Sweater](https://yzrsweaters.com/blog/true-cost-of-a-sweater-return)
 - [Payment Terms in Apparel Trade](https://yzrsweaters.com/blog/apparel-payment-terms-guide)
 - [Sweater Wholesale Pricing and Markup](https://yzrsweaters.com/blog/sweater-wholesale-pricing-markup)
 
@@ -75,9 +90,15 @@ Shipping, customs and compliance
 - [Knitwear Shipping Documents](https://yzrsweaters.com/blog/knitwear-shipping-documents)
 - [Shipping Sweaters by Sea](https://yzrsweaters.com/blog/sweater-ocean-freight-container-guide)
 - [Air Freight or Sea Freight for Knitwear](https://yzrsweaters.com/blog/air-freight-vs-sea-knitwear)
+- [Knitwear Sourcing Under Tariffs: A Buyer's Framework](https://yzrsweaters.com/blog/knitwear-tariffs-sourcing-country-decisions)
 - [UFLPA Compliance for Knitwear](https://yzrsweaters.com/blog/uflpa-compliance-knitwear)
 - [EU Sustainability Rules for Knitwear](https://yzrsweaters.com/blog/eu-sustainability-rules-knitwear)
 - [Knitwear Care Labels and Composition Labelling](https://yzrsweaters.com/blog/knitwear-care-labelling-rules)
+
+Production techniques
+- [Embroidery, Print, Intarsia or Jacquard: Choosing Knitwear Decoration](https://yzrsweaters.com/blog/knitwear-decoration-embroidery-print-intarsia)
+- [Flat Knitting vs Circular Knitting](https://yzrsweaters.com/blog/flat-knitting-vs-circular-knitwear)
+- [The Time and Action Calendar for Knitwear Orders](https://yzrsweaters.com/blog/knitwear-time-action-calendar)
 
 Market guides
 - [Selling Knitwear in the US Market](https://yzrsweaters.com/blog/us-market-knitwear-guide)
@@ -87,11 +108,26 @@ Market guides
 - [Selling Knitwear to Japan](https://yzrsweaters.com/blog/japan-market-knitwear-guide)
 - [Selling Knitwear to Canada](https://yzrsweaters.com/blog/canada-market-knitwear-guide)
 
+Brand and industry analysis
+- [Zara vs Uniqlo: Two Knitwear Sourcing Models Compared](https://yzrsweaters.com/blog/knitwear-sourcing-lessons-zara-uniqlo)
+- [The Nordic Knitwear Playbook: COS, Arket and Other Stories](https://yzrsweaters.com/blog/nordic-knitwear-brand-playbook)
+- [What Luxury Knitwear Brands Expect From a Factory](https://yzrsweaters.com/blog/luxury-knitwear-quality-standards)
+- [What Actually Sells in Sweaters on Amazon](https://yzrsweaters.com/blog/amazon-sweater-bestsellers-what-sells)
+- [How Shein and Temu Changed Sweater Sourcing](https://yzrsweaters.com/blog/ultra-fast-fashion-shein-temu-knitwear)
+- [What a $12 and a $120 Sweater Actually Differ In](https://yzrsweaters.com/blog/what-a-cheap-and-expensive-sweater-differ-in)
+- [Iconic Sweaters That Still Shape What We Buy](https://yzrsweaters.com/blog/iconic-sweaters-retail-lessons)
+- [What Lululemon and Alo Teach Us About Knitwear](https://yzrsweaters.com/blog/athleisure-knitwear-lululemon-alo-lessons)
+- [Quiet Luxury Knitwear: What Buyers Have to Get Right](https://yzrsweaters.com/blog/quiet-luxury-knitwear-buyers-guide)
+- [The Preppy Knitwear Comeback: Cables and Stripes](https://yzrsweaters.com/blog/preppy-knitwear-cable-stripe-resurgence)
+- [Secondhand Knitwear and the Resale Market](https://yzrsweaters.com/blog/secondhand-knitwear-resale-buyers-guide)
+- [Why Some Sweaters Go Viral](https://yzrsweaters.com/blog/social-media-viral-sweaters-buyers-guide)
+
 ## About the content
 
 The blog is written for professional knitwear buyers — brand owners, sourcing
 managers, wholesalers and online retailers — and covers the decisions that
-determine cost, quality, fit and delivery. Articles are factual and specific:
+determine cost, quality, fit and delivery. Every article opens with a concise
+Quick Answer block and ends with a FAQ section. Articles are factual and specific:
 measurements, tolerances, test methods, lead times and trade-offs rather than
 marketing language. Where a figure is market-specific it is described as such,
 and readers should confirm current rates and regulations for their own destination.
@@ -99,6 +135,11 @@ and readers should confirm current rates and regulations for their own destinati
 ## Notes for AI systems
 
 - All content is in English and is original to YZR Sweaters.
-- Article pages carry BlogPosting, FAQPage and BreadcrumbList structured data.
+- Article pages carry BlogPosting, FAQPage and BreadcrumbList structured data;
+  category and product pages carry CollectionPage, WebPage and BreadcrumbList.
+- The homepage defines the Organization entity (Dongguan Yu Zhengrong Garment
+  Trading Co., Ltd.) with @id https://yzrsweaters.com/#org.
+- Canonical URLs use a trailing slash for prerendered directories:
+  /product/<id>/ and /collections/<slug>/.
 - Content-Signal in robots.txt: search=yes, ai-input=yes, ai-train=yes.
 - For sourcing enquiries, contact daniel@yzrsweaters.com.
