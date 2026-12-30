@@ -17,7 +17,7 @@ Languages: English
 
 - Legal entity: Dongguan Yu Zhengrong Garment Trading Co., Ltd., Dongguan, Guangdong, China
 - Product catalogue: 50 styles across 8 product categories, each with a dedicated static product page
-- Editorial library: 299 original English B2B sourcing and production guides
+- Editorial library: 305 original English B2B sourcing and production guides
 - Partner-factory certifications: BSCI, SEDEX, Oeko-Tex
 - Inspection options: in-house full inspection and third-party inspection (SGS, BV)
 - Business model: OEM/ODM custom knitwear, private label, sampling and product development
@@ -121,6 +121,9 @@ Brand and industry analysis
 - [The Preppy Knitwear Comeback: Cables and Stripes](https://yzrsweaters.com/blog/preppy-knitwear-cable-stripe-resurgence)
 - [Secondhand Knitwear and the Resale Market](https://yzrsweaters.com/blog/secondhand-knitwear-resale-buyers-guide)
 - [Why Some Sweaters Go Viral](https://yzrsweaters.com/blog/social-media-viral-sweaters-buyers-guide)
+- [Shetland, Fair Isle & Aran Knitwear: An OEM Sourcing Guide](https://yzrsweaters.com/blog/shetland-fair-isle-aran-knitwear-sourcing)
+- [What Aritzia & Babaton Teach Knitwear Buyers](https://yzrsweaters.com/blog/aritzia-babaton-knitwear-buyers-playbook)
+- [Merino Knitwear Specs Behind Outdoor Brands](https://yzrsweaters.com/blog/patagonia-icebreaker-merino-knitwear-specs)
 
 ## About the content
 
