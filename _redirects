@@ -7,8 +7,9 @@
 /about.html         /about           301
 /contact.html       /contact         301
 /capabilities.html  /capabilities    301
-/product.html       /product         301
-/404.html           /404             301
+# Retire the legacy /product.html stub: send its equity to /products
+/product.html       /products        301
+/product            /products        301
 
 # Blog articles: redirect every /blog/<slug>.html to /blog/<slug>
 /blog/*.html        /blog/:splat     301
